@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collab Whiteboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="board"></canvas>
+
+  <!-- Toolbar floats over the canvas (top-left). The canvas stays full-window
+       behind it; see z-index in style.css. -->
+  <div id="toolbar">
+    <button id="tool-pen" class="tool active">Pen</button>
+    <button id="tool-eraser" class="tool">Eraser</button>
+    <input type="color" id="color" value="#333333" title="Stroke color" />
+    <label class="range">
+      Width
+      <input type="range" id="width" min="1" max="30" value="2" />
+      <span id="width-value">2</span>
+    </label>
+    <button id="clear">Clear</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
